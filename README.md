@@ -62,7 +62,7 @@ To become a skilled full-stack developer by consistently building projects and l
 ## 📫 Connect with me
 
 * GitHub: https://github.com/bisumagar
-* Gmail: bm9804074@gmail.com
+* Email: bm9804074@gmail.com
 
 ---
 

@@ -54,7 +54,7 @@ To become a skilled full-stack developer by consistently building projects and l
 ---
 
 ⭐ Thanks for visiting my profile!
-## Hi there 👋
+
 
 <!--
 **bisumagar/bisumagar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

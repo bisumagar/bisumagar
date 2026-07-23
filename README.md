@@ -1,6 +1,12 @@
-# Hi there 👋, I'm Bishal Magar
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&animation=fadeIn"/>
+</p>
+<h1 align="center">Hi there 👋, I'm Bishal Magar</h1>
 
+<p >
 I'm a developer who enjoys learning by building projects and improving my skills one step at a time.
+</p>
+
 
 ## 🌱 Currently
 
@@ -45,6 +51,13 @@ I'm a developer who enjoys learning by building projects and improving my skills
 To become a skilled full-stack developer by consistently building projects and learning new concepts.
 
 ---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
+
+
+<p align="center">
 
 ## 📫 Connect with me
 

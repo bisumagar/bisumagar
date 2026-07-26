@@ -42,9 +42,22 @@ I'm a developer who enjoys learning by building projects and improving my skills
 ![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-
-
 ---
+
+## 🚀 Projects
+
+### 🛒 Online Clothing Shoping System (E-commerce Platform)
+
+- Product listing, cart & wishlist functionality
+- JWT Based authentication and role-based access
+- Order tracking system
+- Admin dashboard
+- Zustand for state management and Redis for caching.
+- Tech: React, Node, Express, MongoDB
+
+- Live Link : https://project-ii-yyqg.onrender.com
+- GitHub Link : https://github.com/LuciMorninstar/Electronic_Platform
+
 
 ## 🚀 Current Goal
 

@@ -56,7 +56,7 @@ I'm a developer who enjoys learning by building projects and improving my skills
 - Tech: React, Node, Express, MongoDB
 
 - Live Link : https://project-ii-yyqg.onrender.com
-- GitHub Link : https://github.com/LuciMorninstar/Electronic_Platform
+- GitHub Link :https://github.com/bisumagar/Project-II
 
 
 ## 🚀 Current Goal
